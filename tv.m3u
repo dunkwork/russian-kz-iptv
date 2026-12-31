@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="СТС" group-title="Россия",СТС
-https://stream.russian-tv.com/stream?channel=sts
+https://streaming.thestream.cyou/live/296-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 tvg-name="СТС (адаптив thestream)" group-title="Россия",СТС (адаптив thestream)
 https://streaming.thestream.cyou/live/296.m3u8
 #EXTINF:-1 tvg-name="СТС Love" group-title="Россия",СТС Love
@@ -18,7 +18,7 @@ https://stream.russian-tv.com/stream?channel=perviy
 #EXTINF:-1 tvg-name="Первый канал Европа" group-title="Россия",Первый канал Европа
 https://streaming.thestream.cyou/live/210.m3u8
 #EXTINF:-1 tvg-name="ТНТ" group-title="Россия",ТНТ
-https://stream.russian-tv.com/stream?channel=tnt
+https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-z3nz49R1oGQ-5yPSd8pg&e=2082157024&scheme=https
 #EXTINF:-1 tvg-name="ТНТ4" group-title="Россия",ТНТ4
 https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=wObCHnPRPcF59LBoNkQFrQ&e=2098530676&scheme=https
 #EXTINF:-1 tvg-name="НТВ" group-title="Россия",НТВ
@@ -69,6 +69,8 @@ https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=BQ
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 tvg-name="СТС (резерв televizor-24)" group-title="Резервы",СТС (резерв televizor-24)
 https://streaming.televizor-24-tochka.ru/live/296.m3u8
+#EXTINF:-1 tvg-name="СТС (резерв worker)" group-title="Резервы",СТС (резерв worker)
+https://stream.russian-tv.com/stream?channel=sts
 #EXTINF:-1 tvg-name="Россия РТР (резерв televizor-24)" group-title="Резервы",Россия РТР (резерв televizor-24)
 https://streaming.televizor-24-tochka.ru/live/211.m3u8
 #EXTINF:-1 tvg-name="Россия 24 (резерв smotrim)" group-title="Резервы",Россия 24 (резерв smotrim)
@@ -79,8 +81,8 @@ https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=Nn_-Ow7SH4dQytXjDk6ndQ&e=2098530673&scheme=https
 #EXTINF:-1 tvg-name="ТНТ (резерв thestream)" group-title="Резервы",ТНТ (резерв thestream)
 https://streaming.thestream.cyou/live/38.m3u8
-#EXTINF:-1 tvg-name="ТНТ (резерв rutube)" group-title="Резервы",ТНТ (резерв rutube)
-https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-z3nz49R1oGQ-5yPSd8pg&e=2082157024&scheme=https
+#EXTINF:-1 tvg-name="ТНТ (резерв worker)" group-title="Резервы",ТНТ (резерв worker)
+https://stream.russian-tv.com/stream?channel=tnt
 #EXTINF:-1 tvg-name="НТВ (резерв rutube)" group-title="Резервы",НТВ (резерв rutube)
 https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
 #EXTINF:-1 tvg-name="Мир (резерв rutube)" group-title="Резервы",Мир (резерв rutube)
