@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="СТС" group-title="Россия",СТС
 https://stream.russian-tv.com/stream?channel=sts
-#EXTINF:-1 tvg-name="СТС (адаптив, thestream)" group-title="Россия",СТС (адаптив, thestream)
+#EXTINF:-1 tvg-name="СТС (адаптив thestream)" group-title="Россия", thestream)
 https://streaming.thestream.cyou/live/296.m3u8
 #EXTINF:-1 tvg-name="СТС Love" group-title="Россия",СТС Love
 https://bl.rutube.ru/livestream/32dc45cf878497abe1c9695e228f039b/index.m3u8?s=29aA4KNn1aV6d_vJSvKt7Q&e=2097153902&scheme=https
@@ -67,73 +67,73 @@ https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=cA
 https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=BQ7dHLjKhWttyINilC6Lww&e=2098530686&scheme=https
 #EXTINF:-1 tvg-name="Союз" group-title="Россия",Союз
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
-#EXTINF:-1 tvg-name="СТС (резерв, televizor-24)" group-title="Россия — резервы",СТС (резерв, televizor-24)
+#EXTINF:-1 tvg-name="СТС (резерв televizor-24)" group-title="Резервы", televizor-24)
 https://streaming.televizor-24-tochka.ru/live/296.m3u8
-#EXTINF:-1 tvg-name="Россия РТР (резерв, televizor-24)" group-title="Россия — резервы",Россия РТР (резерв, televizor-24)
+#EXTINF:-1 tvg-name="Россия РТР (резерв televizor-24)" group-title="Резервы", televizor-24)
 https://streaming.televizor-24-tochka.ru/live/211.m3u8
-#EXTINF:-1 tvg-name="Россия 24 (резерв, smotrim)" group-title="Россия — резервы",Россия 24 (резерв, smotrim)
+#EXTINF:-1 tvg-name="Россия 24 (резерв smotrim)" group-title="Резервы", smotrim)
 https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
-#EXTINF:-1 tvg-name="Россия К (резерв, smotrim)" group-title="Россия — резервы",Россия К (резерв, smotrim)
+#EXTINF:-1 tvg-name="Россия К (резерв smotrim)" group-title="Резервы", smotrim)
 https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
-#EXTINF:-1 tvg-name="Первый канал (резерв, rutube)" group-title="Россия — резервы",Первый канал (резерв, rutube)
+#EXTINF:-1 tvg-name="Первый канал (резерв rutube)" group-title="Резервы", rutube)
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=Nn_-Ow7SH4dQytXjDk6ndQ&e=2098530673&scheme=https
-#EXTINF:-1 tvg-name="ТНТ (резерв, thestream)" group-title="Россия — резервы",ТНТ (резерв, thestream)
+#EXTINF:-1 tvg-name="ТНТ (резерв thestream)" group-title="Резервы", thestream)
 https://streaming.thestream.cyou/live/38.m3u8
-#EXTINF:-1 tvg-name="ТНТ (резерв, rutube)" group-title="Россия — резервы",ТНТ (резерв, rutube)
+#EXTINF:-1 tvg-name="ТНТ (резерв rutube)" group-title="Резервы", rutube)
 https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-z3nz49R1oGQ-5yPSd8pg&e=2082157024&scheme=https
-#EXTINF:-1 tvg-name="НТВ (резерв, rutube)" group-title="Россия — резервы",НТВ (резерв, rutube)
+#EXTINF:-1 tvg-name="НТВ (резерв rutube)" group-title="Резервы", rutube)
 https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
-#EXTINF:-1 tvg-name="Мир (резерв, rutube)" group-title="Россия — резервы",Мир (резерв, rutube)
+#EXTINF:-1 tvg-name="Мир (резерв rutube)" group-title="Резервы", rutube)
 https://bl.rutube.ru/livestream/afef67d151b5a607dee1ef0aa299a52c/index.m3u8?s=G05m5Q1HB2KzliFc7WFB7w&e=2098530765&scheme=https
-#EXTINF:-1 tvg-name="Мир (резерв, worker)" group-title="Россия — резервы",Мир (резерв, worker)
+#EXTINF:-1 tvg-name="Мир (резерв worker)" group-title="Резервы", worker)
 https://stream.russian-tv.com/stream?channel=mir
-#EXTINF:-1 tvg-name="ТВ Центр (резерв, worker)" group-title="Россия — резервы",ТВ Центр (резерв, worker)
+#EXTINF:-1 tvg-name="ТВ Центр (резерв worker)" group-title="Резервы", worker)
 https://stream.russian-tv.com/stream?channel=tvc
-#EXTINF:-1 tvg-name="Карусель (резерв, smotrim)" group-title="Россия — резервы",Карусель (резерв, smotrim)
+#EXTINF:-1 tvg-name="Карусель (резерв smotrim)" group-title="Резервы", smotrim)
 https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
-#EXTINF:-1 tvg-name="Карусель (резерв, worker)" group-title="Россия — резервы",Карусель (резерв, worker)
+#EXTINF:-1 tvg-name="Карусель (резерв worker)" group-title="Резервы", worker)
 https://stream.russian-tv.com/stream?channel=karusel
-#EXTINF:-1 tvg-name="Муз-ТВ (резерв, worker)" group-title="Россия — резервы",Муз-ТВ (резерв, worker)
+#EXTINF:-1 tvg-name="Муз-ТВ (резерв worker)" group-title="Резервы", worker)
 https://stream.russian-tv.com/stream?channel=muztv
-#EXTINF:-1 tvg-name="360° (резерв, thestream)" group-title="Россия — резервы",360° (резерв, thestream)
+#EXTINF:-1 tvg-name="360° (резерв thestream)" group-title="Резервы", thestream)
 https://streaming.thestream.cyou/live/7000.m3u8
-#EXTINF:-1 tvg-name="Дом кино (резерв, worker)" group-title="Россия — резервы",Дом кино (резерв, worker)
+#EXTINF:-1 tvg-name="Дом кино (резерв worker)" group-title="Резервы", worker)
 https://stream.russian-tv.com/stream?channel=domkino
-#EXTINF:-1 tvg-name="Союз (резерв, rutube)" group-title="Россия — резервы",Союз (резерв, rutube)
+#EXTINF:-1 tvg-name="Союз (резерв rutube)" group-title="Резервы", rutube)
 https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=rESaBIrWnSQ4coQcN2MjHQ&e=2098530733&scheme=https
-#EXTINF:-1 tvg-name="Пятый канал (flussonic)" group-title="Россия — резервы",Пятый канал (flussonic)
+#EXTINF:-1 tvg-name="Пятый канал (flussonic)" group-title="Резервы",Пятый канал (flussonic)
 https://flussonic.mkpnet.ru/tv-a5ff8c7a86c8b951/video.m3u8
-#EXTINF:-1 tvg-name="РЕН ТВ (flussonic)" group-title="Россия — резервы",РЕН ТВ (flussonic)
+#EXTINF:-1 tvg-name="РЕН ТВ (flussonic)" group-title="Резервы",РЕН ТВ (flussonic)
 https://flussonic.mkpnet.ru/tv-44dfec2799c5738e/video.m3u8
-#EXTINF:-1 tvg-name="Домашний (flussonic)" group-title="Россия — резервы",Домашний (flussonic)
+#EXTINF:-1 tvg-name="Домашний (flussonic)" group-title="Резервы",Домашний (flussonic)
 https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
-#EXTINF:-1 tvg-name="Первый канал (flussonic)" group-title="Россия — резервы",Первый канал (flussonic)
+#EXTINF:-1 tvg-name="Первый канал (flussonic)" group-title="Резервы",Первый канал (flussonic)
 https://flussonic.mkpnet.ru/tv-4f9598ab5f91dca4/video.m3u8
-#EXTINF:-1 tvg-name="Россия 1 (flussonic)" group-title="Россия — резервы",Россия 1 (flussonic)
+#EXTINF:-1 tvg-name="Россия 1 (flussonic)" group-title="Резервы",Россия 1 (flussonic)
 https://flussonic.mkpnet.ru/tv-d696bdfd6a0e4373/video.m3u8
-#EXTINF:-1 tvg-name="Россия 24 (flussonic)" group-title="Россия — резервы",Россия 24 (flussonic)
+#EXTINF:-1 tvg-name="Россия 24 (flussonic)" group-title="Резервы",Россия 24 (flussonic)
 https://flussonic.mkpnet.ru/tv-6c5b49dbcf811fc6/video.m3u8
-#EXTINF:-1 tvg-name="Россия К (flussonic)" group-title="Россия — резервы",Россия К (flussonic)
+#EXTINF:-1 tvg-name="Россия К (flussonic)" group-title="Резервы",Россия К (flussonic)
 https://flussonic.mkpnet.ru/tv-111deaa2142146ee/video.m3u8
-#EXTINF:-1 tvg-name="Матч ТВ (flussonic)" group-title="Россия — резервы",Матч ТВ (flussonic)
+#EXTINF:-1 tvg-name="Матч ТВ (flussonic)" group-title="Резервы",Матч ТВ (flussonic)
 https://flussonic.mkpnet.ru/tv-d3098523a4409835/video.m3u8
-#EXTINF:-1 tvg-name="Муз-ТВ (flussonic)" group-title="Россия — резервы",Муз-ТВ (flussonic)
+#EXTINF:-1 tvg-name="Муз-ТВ (flussonic)" group-title="Резервы",Муз-ТВ (flussonic)
 https://flussonic.mkpnet.ru/tv-4a4cb3e0aac082c9/video.m3u8
-#EXTINF:-1 tvg-name="Пятница (flussonic)" group-title="Россия — резервы",Пятница (flussonic)
+#EXTINF:-1 tvg-name="Пятница (flussonic)" group-title="Резервы",Пятница (flussonic)
 https://flussonic.mkpnet.ru/tv-7d5e5db805057e8f/video.m3u8
-#EXTINF:-1 tvg-name="Суббота! (flussonic)" group-title="Россия — резервы",Суббота! (flussonic)
+#EXTINF:-1 tvg-name="Суббота! (flussonic)" group-title="Резервы",Суббота! (flussonic)
 https://flussonic.mkpnet.ru/tv-2e0a7cc949958b60/video.m3u8
-#EXTINF:-1 tvg-name="2x2 (flussonic)" group-title="Россия — резервы",2x2 (flussonic)
+#EXTINF:-1 tvg-name="2x2 (flussonic)" group-title="Резервы",2x2 (flussonic)
 https://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
-#EXTINF:-1 tvg-name="ТВ-3 (flussonic)" group-title="Россия — резервы",ТВ-3 (flussonic)
+#EXTINF:-1 tvg-name="ТВ-3 (flussonic)" group-title="Резервы",ТВ-3 (flussonic)
 https://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8
-#EXTINF:-1 tvg-name="ОТР (flussonic)" group-title="Россия — резервы",ОТР (flussonic)
+#EXTINF:-1 tvg-name="ОТР (flussonic)" group-title="Резервы",ОТР (flussonic)
 https://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8
-#EXTINF:-1 tvg-name="ТНТ4 (flussonic)" group-title="Россия — резервы",ТНТ4 (flussonic)
+#EXTINF:-1 tvg-name="ТНТ4 (flussonic)" group-title="Резервы",ТНТ4 (flussonic)
 https://flussonic.mkpnet.ru/tv-5f6d3cfda1af8989/video.m3u8
-#EXTINF:-1 tvg-name="Ю (flussonic)" group-title="Россия — резервы",Ю (flussonic)
+#EXTINF:-1 tvg-name="Ю (flussonic)" group-title="Резервы",Ю (flussonic)
 https://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8
-#EXTINF:-1 tvg-name="Че! (flussonic)" group-title="Россия — резервы",Че! (flussonic)
+#EXTINF:-1 tvg-name="Че! (flussonic)" group-title="Резервы",Че! (flussonic)
 https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
-#EXTINF:-1 tvg-name="Мир 24 (flussonic)" group-title="Россия — резервы",Мир 24 (flussonic)
+#EXTINF:-1 tvg-name="Мир 24 (flussonic)" group-title="Резервы",Мир 24 (flussonic)
 https://flussonic.mkpnet.ru/tv-d76fe26181666459/video.m3u8
