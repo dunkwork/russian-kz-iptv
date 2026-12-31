@@ -10,7 +10,7 @@ https://streaming.thestream.cyou/live/211.m3u8
 #EXTINF:-1 tvg-name="Россия 1" group-title="Россия",Россия 1
 https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
 #EXTINF:-1 tvg-name="Россия 24" group-title="Россия",Россия 24
-https://streaming.thestream.cyou/live/30.m3u8
+https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 #EXTINF:-1 tvg-name="Россия К (Культура)" group-title="Россия",Россия К (Культура)
 https://bl.rutube.ru/livestream/d0c0d69362edfbe706cb82d973439bb5/index.m3u8?s=KeQXU2HFsTQeCuQVSmNz9Q&e=2098530678&scheme=https
 #EXTINF:-1 tvg-name="Первый канал" group-title="Россия",Первый канал
@@ -26,9 +26,9 @@ https://stream.russian-tv.com/stream?channel=ntv
 #EXTINF:-1 tvg-name="НТВ Мир" group-title="Россия",НТВ Мир
 https://streaming.thestream.cyou/live/213.m3u8
 #EXTINF:-1 tvg-name="Мир" group-title="Россия",Мир
-https://tvcdn01.oktv.kz/tv/mir/index.m3u8
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 tvg-name="Мир 24" group-title="Россия",Мир 24
-https://bl.rutube.ru/livestream/43269ba8fb179e298b1e497f557e8d2d/index.m3u8?s=tkFtvPXlXvoaRv97dFNNUA&e=2098530764&scheme=https
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 #EXTINF:-1 tvg-name="ТВ Центр" group-title="Россия",ТВ Центр
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Карусель" group-title="Россия",Карусель
@@ -67,6 +67,30 @@ https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=cA
 https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=BQ7dHLjKhWttyINilC6Lww&e=2098530686&scheme=https
 #EXTINF:-1 tvg-name="Союз" group-title="Россия",Союз
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 tvg-name="Суббота!" group-title="Россия",Суббота!
+https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
+#EXTINF:-1 tvg-name="Discovery Channel" group-title="Кино и Познавательные",Discovery Channel
+http://217.113.17.129/Discovery/index.m3u8
+#EXTINF:-1 tvg-name="TLC" group-title="Кино и Познавательные",TLC
+http://217.113.17.129/Tlc/index.m3u8
+#EXTINF:-1 tvg-name="100% Сериал" group-title="Кино и Познавательные",100% Сериал
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
+#EXTINF:-1 tvg-name="100% Классика" group-title="Кино и Познавательные",100% Классика
+https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
+#EXTINF:-1 tvg-name="100% Мужское" group-title="Кино и Познавательные",100% Мужское
+https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
+#EXTINF:-1 tvg-name="100% Любовь" group-title="Кино и Познавательные",100% Любовь
+https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
+#EXTINF:-1 tvg-name="Qazaqstan HD" group-title="Казахстан",Qazaqstan HD
+https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8
+#EXTINF:-1 tvg-name="КТК HD" group-title="Казахстан",КТК HD
+http://89.218.30.37/ktklive/live.hq/playlist.m3u8
+#EXTINF:-1 tvg-name="Jibek Joly HD" group-title="Казахстан",Jibek Joly HD
+https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
+#EXTINF:-1 tvg-name="Silk Way" group-title="Казахстан",Silk Way
+https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
+#EXTINF:-1 tvg-name="QazSport" group-title="Казахстан",QazSport
+https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
 #EXTINF:-1 tvg-name="СТС (резерв televizor-24)" group-title="Резервы",СТС (резерв televizor-24)
 https://streaming.televizor-24-tochka.ru/live/296.m3u8
 #EXTINF:-1 tvg-name="СТС (резерв worker)" group-title="Резервы",СТС (резерв worker)
